@@ -1,0 +1,33 @@
+/* App-level styles */
+
+/* Ensure smooth page transitions */
+.main-content > div {
+  animation: fadeIn 0.3s ease;
+}
+
+/* Fix select dropdown bg for dark mode */
+.form-select option {
+  background: #1a1a3e;
+  color: #fff;
+}
+
+/* Phone frame adjustments for BrowserRouter */
+.phone-frame-content .navbar {
+  position: relative;
+}
+
+.phone-frame-content .layout-with-sidebar {
+  min-height: auto;
+}
+
+.phone-frame-content .sidebar {
+  display: none;
+}
+
+.phone-frame-content .main-content {
+  padding: 16px;
+}
+
+.phone-frame-content .footer {
+  padding: 24px 16px;
+}
